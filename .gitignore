@@ -10,9 +10,10 @@ __pycache__/
 .vscode/
 .idea/
 
-# OS files
+# OS & Office temp lock files
 .DS_Store
 Thumbs.db
+~$*
 
 # Virtual environments
 .venv/
